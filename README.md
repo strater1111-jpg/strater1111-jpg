@@ -22,5 +22,5 @@
 ---
 
 Связаться со мной можно через **почту** или **ТГ**: \
-* **Telegram:** [@diji_in_the_dark](https://t.me)
+* **Telegram:** [@strater1111](https://t.me)
 * **Email:** strater1111@gmail.com
