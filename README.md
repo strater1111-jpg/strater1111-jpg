@@ -22,5 +22,5 @@
 ---
 
 Связаться со мной можно через **почту** или **ТГ**: \
-* **Telegram:** [@strater1111](https://t.me)
+* **Telegram:** [@strater1111](https://t.me/@strater1111)
 * **Email:** strater1111@gmail.com
